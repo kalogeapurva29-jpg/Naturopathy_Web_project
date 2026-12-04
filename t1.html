@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title> Arogyam Yog-Naturopathy Clinic</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Arogyam Yog-Naturopathy Clinic</div>
+
+<nav>
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="offers.html">Offers</a></li>
+</ul>
+</nav>
+
+<button class="btn" onclick="bookAppointment()">Book Appointment</button>
+
+</header>
+
+
+<section class="page-banner" style="background-image:url(images/hero.jpg)">
+
+
+
+<section class="offers-section">
+
+<h2>Today's Offers</h2>
+
+<ul id="offerList"></ul>
+
+<button onclick="ownerLogin()" class="owner-btn">Owner Login</button>
+
+<div id="adminPanel" style="display:none; margin-top:20px;">
+
+<input type="text" id="offerText" placeholder="Enter today's offer">
+
+<button onclick="addOffer()">Add Offer</button>
+
+</div>
+
+</section>
+<section style="padding:60px;text-align:center">
+
+<h2>Welcome to Our Naturopathy Center</h2>
+
+<p>
+We provide natural healing therapies including Ayurvedic massage,
+Mud therapy and Panchkarma wellness treatments,Diet therapy.
+</p>
+
+</section>
+
+<footer>
+
+© 2026 Arogyam Yog-Naturopathy Center
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,210 @@
+/* ================= COMMON RESET ================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  line-height:1.6;
+}
+
+/* ========================================================= */
+/* ================= HOME PAGE (NEW STYLE) ================== */
+/* ========================================================= */
+
+body.home{
+  background:#f7f5ef;
+  color:#2b2b2b;
+}
+
+/* HEADER */
+.home .site-header{
+  position:sticky;
+  top:0;
+  background:#2f5d50;
+  color:white;
+}
+
+/* NAV */
+.home .nav-wrapper{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 60px;
+}
+
+.home .nav-links{
+  display:flex;
+  gap:20px;
+  list-style:none;
+}
+
+.home .nav-links a{
+  color:white;
+}
+
+/* HERO (NEW DESIGN ONLY HOME) */
+.home .hero-banner{
+  min-height:90vh;
+  display:flex;
+  align-items:center;
+  background:url("images/therapy7.jpg") center/cover no-repeat;
+}
+
+.home .hero-content{
+  display:grid;
+  grid-template-columns:1.2fr 0.8fr;
+  gap:40px;
+  padding:80px;
+  color:white;
+}
+
+.home .hero-left h1{
+  font-size:60px;
+}
+
+.home .hero-card{
+  background:white;
+  padding:25px;
+  border-radius:20px;
+}
+
+/* BUTTON */
+.home .btn{
+  padding:12px 24px;
+  border-radius:30px;
+}
+
+.home .btn-primary{
+  background:#c58a46;
+  color:white;
+}
+
+/* SERVICES (NEW) */
+.home .services-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+  padding:60px;
+}
+
+/* FOOTER */
+.home .site-footer{
+  background:#1f4339;
+  color:white;
+  padding:20px;
+}
+
+/* ========================================================= */
+/* ============== OTHER PAGES (OLD STYLE) =================== */
+/* ========================================================= */
+
+body.other{
+  background:#f5f3ef;
+  color:#333;
+}
+
+/* HEADER OLD */
+.other header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 60px;
+  background:#2f5d50;
+  color:white;
+}
+
+/* NAV OLD */
+.other nav ul{
+  display:flex;
+  list-style:none;
+}
+
+.other nav ul li{
+  margin:0 15px;
+}
+
+.other nav ul li a{
+  color:white;
+}
+
+/* PAGE BANNER */
+.other .page-banner{
+  height:400px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* ABOUT PAGE */
+.other .about-section{
+  display:flex;
+  gap:40px;
+  padding:60px;
+  flex-wrap:wrap;
+}
+
+.other .about-section img{
+  width:400px;
+  border-radius:10px;
+}
+
+.other .about-text{
+  max-width:600px;
+}
+
+/* GALLERY */
+.other .gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  padding:40px;
+}
+
+.other .gallery-grid img{
+  height:200px;
+  object-fit:cover;
+}
+
+/* CONTACT */
+.other .contact-container{
+  display:flex;
+  gap:30px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.other .contact-box{
+  background:white;
+  padding:20px;
+  width:250px;
+}
+
+/* FOOTER OLD */
+.other footer{
+  background:#2f5d50;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+
+/* ========================================================= */
+/* ================= RESPONSIVE ============================= */
+/* ========================================================= */
+
+@media(max-width:768px){
+
+  .home .hero-content{
+    grid-template-columns:1fr;
+  }
+
+  .home .services-grid{
+    grid-template-columns:1fr;
+  }
+
+  .other .about-section{
+    flex-direction:column;
+  }
+}
